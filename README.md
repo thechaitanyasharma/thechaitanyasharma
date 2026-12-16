@@ -95,12 +95,5 @@ Mechanical and Mechatronics R&D Engineer specializing in **electric vehicle arch
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thechaitanyasharma&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" />
 </div>
 
-<br/>
-
-<!-- Animated Contribution Snake -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
-</div>
-
 <!-- Animated Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=110&section=footer" width="100%" />

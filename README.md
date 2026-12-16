@@ -1,35 +1,15 @@
-<div align="center">
-
-<!-- Animated AMOLED Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:000000,65:0a0a0a,100:1a1508&amp;height=210&amp;section=header&amp;text=Chaitanya%20Sharma&amp;fontSize=46&amp;fontColor=D4AF37&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Robotics%20%7C%20EV%20Powertrain%20%26%20Chassis%20%7C%20Mechanical%20R%26D&amp;descAlignY=60&amp;descSize=16" width="100%" />
+<!-- Animated AMOLED Dark Green & Black Header -->
+![Chaitanya Sharma](https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:021a12,100:064e3b&height=210&section=header&text=Chaitanya%20Sharma&fontSize=46&fontColor=10b981&animation=fadeIn&fontAlignY=38&desc=Robotics%20%7C%20EV%20Powertrain%20%26%20Chassis%20%7C%20Mechanical%20R%26D&descAlignY=60&descSize=16)
 
 <!-- Dynamic Typing Subtitle -->
-<a href="https://github.com/thechaitanyasharma">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=D4AF37&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Mechanical+R%26D+%26+Product+Engineering;Electric+Vehicle+Powertrains+%26+Battery+Systems;CAD%2FCAE+Simulation+%7C+DFM%2FDFA+%7C+GD%26T;Hardware-in-the-Loop+(HIL)+Test+Rigs+%26+Prototyping" alt="Typing SVG" />
-</a>
-
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Mechanical+R%26D+%26+Product+Engineering;Electric+Vehicle+Powertrains+%26+Battery+Systems;CAD%2FCAE+Simulation+%7C+DFM%2FDFA+%7C+GD%26T;Hardware-in-the-Loop+(HIL)+Test+Rigs+%26+Prototyping)](https://github.com/thechaitanyasharma)
 
 <!-- Social & Portfolio Badges -->
-<p align="center">
-  <a href="https://linkedin.com/in/thechaitanyasharma/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&amp;logo=linkedin&amp;logoColor=D4AF37" alt="LinkedIn" />
-  </a>
-  <a href="https://sites.google.com/view/thechaitanyasharma/home">
-    <img src="https://img.shields.io/badge/Engineering_Portfolio-000000?style=for-the-badge&amp;logo=google-chrome&amp;logoColor=D4AF37" alt="Portfolio" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/thechaitanyash">
-    <img src="https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=D4AF37" alt="HackerRank" />
-  </a>
-  <a href="mailto:chaitanyasharma700@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=D4AF37" alt="Email" />
-  </a>
-  <a href="https://youtube.com/@themoviezen">
-    <img src="https://img.shields.io/badge/MovieZen_(10K+)-000000?style=for-the-badge&amp;logo=youtube&amp;logoColor=D4AF37" alt="YouTube" />
-  </a>
-</p>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=10B981)](https://linkedin.com/in/thechaitanyasharma/)
+[![Engineering Portfolio](https://img.shields.io/badge/Engineering_Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=10B981)](https://sites.google.com/view/thechaitanyasharma/home)
+[![HackerRank](https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=10B981)](https://www.hackerrank.com/profile/thechaitanyash)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=10B981)](mailto:chaitanyasharma700@gmail.com)
+[![MovieZen](https://img.shields.io/badge/MovieZen_(10K+)-000000?style=for-the-badge&logo=youtube&logoColor=10B981)](https://youtube.com/@themoviezen)
 
 ---
 
@@ -46,36 +26,27 @@ Mechanical and Mechatronics R&D Engineer specializing in **electric vehicle arch
 
 ### ◈ Engineering & Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>CAD, Simulation &amp; Manufacturing</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Siemens_NX-000000?style=flat-square&amp;logo=siemens&amp;logoColor=D4AF37" alt="Siemens NX" />
-        <img src="https://img.shields.io/badge/SolidWorks-000000?style=flat-square&amp;logo=dassaultsystemes&amp;logoColor=D4AF37" alt="SolidWorks" />
-        <img src="https://img.shields.io/badge/Fusion_360-000000?style=flat-square&amp;logo=autodesk&amp;logoColor=D4AF37" alt="Fusion 360" />
-        <img src="https://img.shields.io/badge/AutoCAD-000000?style=flat-square&amp;logo=autodesk&amp;logoColor=D4AF37" alt="AutoCAD" />
-        <img src="https://img.shields.io/badge/Ansys_Polyflow_%26_FEA-000000?style=flat-square&amp;logo=ansys&amp;logoColor=D4AF37" alt="Ansys" />
-        <img src="https://img.shields.io/badge/GD%26T_%26_DFM%2FDFA-000000?style=flat-square&amp;logoColor=D4AF37" alt="GD&amp;T" />
-        <img src="https://img.shields.io/badge/Stratasys_Fortus_450mc-000000?style=flat-square&amp;logoColor=D4AF37" alt="Stratasys" />
-        <img src="https://img.shields.io/badge/TIG%2FMIG_Welding-000000?style=flat-square&amp;logoColor=D4AF37" alt="Welding" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>EV Powertrain, Firmware &amp; AI</h4>
-      <p>
-        <img src="https://img.shields.io/badge/Python-000000?style=flat-square&amp;logo=python&amp;logoColor=D4AF37" alt="Python" />
-        <img src="https://img.shields.io/badge/C%2FC%2B%2B-000000?style=flat-square&amp;logo=cplusplus&amp;logoColor=D4AF37" alt="C/C++" />
-        <img src="https://img.shields.io/badge/MATLAB_%26_Simulink-000000?style=flat-square&amp;logo=mathworks&amp;logoColor=D4AF37" alt="MATLAB" />
-        <img src="https://img.shields.io/badge/ROS_%2F_ROS2-000000?style=flat-square&amp;logo=ros&amp;logoColor=D4AF37" alt="ROS" />
-        <img src="https://img.shields.io/badge/Arduino_%26_Embedded-000000?style=flat-square&amp;logo=arduino&amp;logoColor=D4AF37" alt="Arduino" />
-        <img src="https://img.shields.io/badge/TensorFlow_%26_OpenCV-000000?style=flat-square&amp;logo=tensorflow&amp;logoColor=D4AF37" alt="TensorFlow" />
-        <img src="https://img.shields.io/badge/Custom_BMS_%26_BLDC-000000?style=flat-square&amp;logoColor=D4AF37" alt="BMS" />
-        <img src="https://img.shields.io/badge/HIL_%26_VFD_Test_Rigs-000000?style=flat-square&amp;logoColor=D4AF37" alt="HIL" />
-      </p>
-    </td>
-  </tr>
-</table>
+**CAD, Simulation & Manufacturing**
+
+![Siemens NX](https://img.shields.io/badge/Siemens_NX-000000?style=flat-square&logo=siemens&logoColor=10B981)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-000000?style=flat-square&logo=dassaultsystemes&logoColor=10B981)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-000000?style=flat-square&logo=autodesk&logoColor=10B981)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-000000?style=flat-square&logo=autodesk&logoColor=10B981)
+![Ansys](https://img.shields.io/badge/Ansys_Polyflow_%26_FEA-000000?style=flat-square&logo=ansys&logoColor=10B981)
+![GD&T](https://img.shields.io/badge/GD%26T_%26_DFM%2FDFA-000000?style=flat-square&logoColor=10B981)
+![Stratasys](https://img.shields.io/badge/Stratasys_Fortus_450mc-000000?style=flat-square&logoColor=10B981)
+![Welding](https://img.shields.io/badge/TIG%2FMIG_Welding-000000?style=flat-square&logoColor=10B981)
+
+**EV Powertrain, Firmware & AI**
+
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=10B981)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=10B981)
+![MATLAB](https://img.shields.io/badge/MATLAB_%26_Simulink-000000?style=flat-square&logo=mathworks&logoColor=10B981)
+![ROS](https://img.shields.io/badge/ROS_%2F_ROS2-000000?style=flat-square&logo=ros&logoColor=10B981)
+![Arduino](https://img.shields.io/badge/Arduino_%26_Embedded-000000?style=flat-square&logo=arduino&logoColor=10B981)
+![TensorFlow](https://img.shields.io/badge/TensorFlow_%26_OpenCV-000000?style=flat-square&logo=tensorflow&logoColor=10B981)
+![BMS](https://img.shields.io/badge/Custom_BMS_%26_BLDC-000000?style=flat-square&logoColor=10B981)
+![HIL](https://img.shields.io/badge/HIL_%26_VFD_Test_Rigs-000000?style=flat-square&logoColor=10B981)
 
 ---
 
@@ -95,35 +66,13 @@ Mechanical and Mechatronics R&D Engineer specializing in **electric vehicle arch
 
 Profile: [`hackerrank.com/profile/thechaitanyash`](https://www.hackerrank.com/profile/thechaitanyash)
 
-<table>
-  <tr>
-    <td width="45%" valign="top">
-      <h4>Skill Badges</h4>
-      <ul>
-        <li><strong>C++:</strong> 5 Stars</li>
-        <li><strong>Java:</strong> 5 Stars</li>
-        <li><strong>Python:</strong> 5 Stars</li>
-        <li><strong>Ruby:</strong> 5 Stars</li>
-        <li><strong>C Language:</strong> 5 Stars</li>
-        <li><strong>Problem Solving:</strong> 4 Stars</li>
-        <li><strong>SQL:</strong> 1 Star</li>
-      </ul>
-    </td>
-    <td width="55%" valign="top">
-      <h4>Verified Skill Certifications</h4>
-      <ul>
-        <li><strong>Problem Solving:</strong> Basic &amp; Intermediate</li>
-        <li><strong>SQL:</strong> Basic, Intermediate &amp; Advanced</li>
-        <li><strong>JavaScript:</strong> Intermediate</li>
-        <li><strong>Python:</strong> Basic</li>
-        <li><strong>Java:</strong> Basic</li>
-        <li><strong>C#:</strong> Basic</li>
-        <li><strong>CSS:</strong> Basic</li>
-        <li><strong>React:</strong> Basic</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+| Domain | Verified Badges & Certifications |
+| :--- | :--- |
+| **5-Star Skill Badges** | `C++` • `Java` • `Python` • `Ruby` • `C Language` |
+| **Additional Badges** | `Problem Solving (4-Star)` • `SQL (1-Star)` |
+| **Verified Certifications** | `Problem Solving (Basic, Intermediate)` • `SQL (Basic, Intermediate, Advanced)` • `JavaScript (Intermediate)` • `Python (Basic)` • `Java (Basic)` • `C# (Basic)` • `CSS (Basic)` • `React (Basic)` |
 
-<!-- Animated AMOLED Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1a1508,35:0a0a0a,100:000000&amp;height=110&amp;section=footer" width="100%" />
+---
+
+<!-- Animated AMOLED Dark Green & Black Footer -->
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,40:021a12,100:000000&height=110&section=footer)

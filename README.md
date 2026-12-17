@@ -1,10 +1,8 @@
-<!-- Animated AMOLED Dark Green & Black Header -->
-![Chaitanya Sharma](https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:021a12,100:064e3b&height=210&section=header&text=Chaitanya%20Sharma&fontSize=46&fontColor=10b981&animation=fadeIn&fontAlignY=38&desc=Robotics%20%7C%20EV%20Powertrain%20%26%20Chassis%20%7C%20Mechanical%20R%26D&descAlignY=60&descSize=16)
+# Chaitanya Sharma
+**Robotics | EV Powertrain & Chassis | Mechanical R&D**
 
-<!-- Dynamic Typing Subtitle -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Mechanical+R%26D+%26+Product+Engineering;Electric+Vehicle+Powertrains+%26+Battery+Systems;CAD%2FCAE+Simulation+%7C+DFM%2FDFA+%7C+GD%26T;Hardware-in-the-Loop+(HIL)+Test+Rigs+%26+Prototyping)](https://github.com/thechaitanyasharma)
 
-<!-- Social & Portfolio Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=10B981)](https://linkedin.com/in/thechaitanyasharma/)
 [![Engineering Portfolio](https://img.shields.io/badge/Engineering_Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=10B981)](https://sites.google.com/view/thechaitanyasharma/home)
 [![HackerRank](https://img.shields.io/badge/HackerRank-000000?style=for-the-badge&logo=hackerrank&logoColor=10B981)](https://www.hackerrank.com/profile/thechaitanyash)
@@ -71,8 +69,3 @@ Profile: [`hackerrank.com/profile/thechaitanyash`](https://www.hackerrank.com/pr
 | **5-Star Skill Badges** | `C++` • `Java` • `Python` • `Ruby` • `C Language` |
 | **Additional Badges** | `Problem Solving (4-Star)` • `SQL (1-Star)` |
 | **Verified Certifications** | `Problem Solving (Basic, Intermediate)` • `SQL (Basic, Intermediate, Advanced)` • `JavaScript (Intermediate)` • `Python (Basic)` • `Java (Basic)` • `C# (Basic)` • `CSS (Basic)` • `React (Basic)` |
-
----
-
-<!-- Animated AMOLED Dark Green & Black Footer -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,40:021a12,100:000000&height=110&section=footer)
